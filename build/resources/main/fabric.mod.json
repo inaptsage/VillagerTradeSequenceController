@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "villager_trade_sequence_controller",
+  "version": "${version}",
+  "name": "Villager Trade Sequence Controller",
+  "description": "Advances trade-generation sequences for tradeable villager professions by replaying vanilla trade generation into discarded offers.",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.codex.villagertradeseq.VillagerTradeSequenceController"] },
+  "mixins": ["villager_trade_sequence_controller.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "26.3", "java": ">=25", "fabric-api": "*" }
+}
